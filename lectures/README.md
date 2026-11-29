@@ -4,8 +4,8 @@ Click a lecture to see all its files, including the question files (`qN.py`) and
 
 | Lecture | Presentation | Questions (PDF) | Questions + Solutions (PDF) | All Files |
 |---|---|---|---|---|
-| [Lecture 4](lecture4/) | [Presentation](lecture4/presentation.html) |  |  | [ZIP](lecture4/lecture4.zip) |
-| [Lecture 5](lecture5/) | [Presentation](lecture5/presentation.html) |  |  | [ZIP](lecture5/lecture5.zip) |
+| [Lecture 4](lecture4/) |  |  |  | [ZIP](lecture4/lecture4.zip) |
+| [Lecture 5](lecture5/) |  |  |  | [ZIP](lecture5/lecture5.zip) |
 | [Lecture 6](lecture6/) | [Presentation](lecture6/lecture6_presentation.html) | [Questions](lecture6/lecture6_questions.pdf) | [Solutions](lecture6/lecture6_questions_and_solutions.pdf) | [ZIP](lecture6/lecture6.zip) |
 | [Lecture 7](lecture7/) | [Presentation](lecture7/lecture7_presentation.html) | [Questions](lecture7/lecture7_questions.pdf) | [Solutions](lecture7/lecture7_questions_and_solutions.pdf) | [ZIP](lecture7/lecture7.zip) |
 | [Lecture 8](lecture8/) | [Presentation](lecture8/lecture8_presentation.html) | [Questions](lecture8/lecture8_questions.pdf) | [Solutions](lecture8/lecture8_questions_and_solutions.pdf) | [ZIP](lecture8/lecture8.zip) |
@@ -28,3 +28,4 @@ Click a lecture to see all its files, including the question files (`qN.py`) and
 | [Lecture 25](lecture25/) |  |  |  | [ZIP](lecture25/lecture25.zip) |
 | [Lecture 26](lecture26/) | [Presentation](lecture26/lecture26_presentation.html) | [Questions](lecture26/lecture26_questions.pdf) | [Solutions](lecture26/lecture26_questions_and_solutions.pdf) | [ZIP](lecture26/lecture26.zip) |
 | [Lecture 27](lecture27/) |  |  |  | [ZIP](lecture27/lecture27.zip) |
+| [Lecture 28](lecture28/) | [Presentation](lecture28/lecture28_presentation.html) | [Questions](lecture28/lecture28_questions.pdf) | [Solutions](lecture28/lecture28_questions_and_solutions.pdf) | [ZIP](lecture28/lecture28.zip) |

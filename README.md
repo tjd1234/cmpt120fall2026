@@ -156,12 +156,8 @@ presentation.
 
 ### Week 13 (Nov 30 to Dec 4)
 
-- slack time
-
-- possible topics (if time permits):
-  - list comprehensions
-  - optional types
-  - the match statement
+- [Lecture examples](https://github.com/tjd1234/cmpt120fall2026/tree/main/lectures):
+  - [lecture 28 examples](lectures/lecture28/)
   - AI agents for programming
 
 ### Week 14 (Dec 7)
