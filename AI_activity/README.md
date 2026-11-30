@@ -6,14 +6,14 @@ In this activity, your task is to use AI to make a graphical and mouse-based
 You can use any AI you want, such as [ChatGPT](https://chatgpt.com) or
 [Gemini](https://gemini.google.com). You do *not* need to use a paid AI service.
 
-You should write English prompts to guide the AI to write the program. The
+Your task is to write English prompts to guide the AI to write the program. The
 output should be plain Python that could run on anyone's computer if they have
-Python installed with turtle graphics. Do not let the AI use any extra libraries
-or frameworks that don't come with Python by default.
+Python installed with turtle graphics. **Don't** let the AI use any extra
+libraries or frameworks that don't come with Python by default.
 
-You should probably not try to make the program in one big prompt. Instead, ask
-the AI to make the basic game, and then add features one at a time with separate
-prompts.
+You should probably **not** try to make the program in one big prompt. Instead,
+ask the AI to make the basic game, and then add features one at a time with
+separate prompts.
 
 For each prompt, you should save the program the AI creates. For example, call
 the first version of the program `tictactoe_1.py`. Then when you ask the AI to
@@ -46,8 +46,8 @@ Save your prompts to the AI by copying-and-pasting them into
 
 ## Optional features
 
-In addition to the basic requirements, please add at least one other good,
-cool, or fun feature you can think of. A few examples:
+In addition to the basic requirements, please add at least one more cool or fun
+feature you can think of. A few examples:
 
 - when the human wins, make some animated fireworks
 
