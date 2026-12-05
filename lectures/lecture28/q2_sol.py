@@ -105,7 +105,6 @@ assert mergesort([3, 1, 4, 1, 5, 9, 2, 6, 5]) == [1, 1, 2, 3, 4, 5, 5, 6, 9]
 
 print("All mergesort tests passed!")
 
-
 filename = 'unsorted50000.txt'
 print(f"Testing mergesort vs selection_sort  on {filename}...")
 
@@ -137,7 +136,7 @@ print(f"selection_sort took {ss_seconds:.2f} seconds.")
 print('\nSorting with mergesort ...')
 start = time.time()
 mergesort(lst2)
-#lst2.sort()  # replace mergesort with built-in sort to see how fast it is
+# lst2.sort()  # replace mergesort with built-in sort to see how fast it is
 end = time.time()
 ms_seconds = end - start
 print(f"mergesort took {ms_seconds:.2f} seconds.")
@@ -147,4 +146,3 @@ print(f"mergesort took {ms_seconds:.2f} seconds.")
 #
 time_ratio = round(ss_seconds / ms_seconds) 
 print(f"\nmergesort was {time_ratio} times faster than selection_sort.")
-

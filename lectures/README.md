@@ -29,3 +29,4 @@ Click a lecture to see all its files, including the question files (`qN.py`) and
 | [Lecture 26](lecture26/) | [Presentation](lecture26/lecture26_presentation.html) | [Questions](lecture26/lecture26_questions.pdf) | [Solutions](lecture26/lecture26_questions_and_solutions.pdf) | [ZIP](lecture26/lecture26.zip) |
 | [Lecture 27](lecture27/) |  |  |  | [ZIP](lecture27/lecture27.zip) |
 | [Lecture 28](lecture28/) | [Presentation](lecture28/lecture28_presentation.html) | [Questions](lecture28/lecture28_questions.pdf) | [Solutions](lecture28/lecture28_questions_and_solutions.pdf) | [ZIP](lecture28/lecture28.zip) |
+| [Lecture 30](lecture30/) |  |  |  | [ZIP](lecture30/lecture30.zip) |

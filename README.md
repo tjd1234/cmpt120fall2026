@@ -158,7 +158,8 @@ presentation.
 
 - [Lecture examples](https://github.com/tjd1234/cmpt120fall2026/tree/main/lectures):
   - [lecture 28 examples](lectures/lecture28/)
-  - AI agents for programming
+  - AI coding (see Canvas assignments)
+  - [lecture 30 quiz](lectures/lecture30/)
 
 ### Week 14 (Dec 7)
 
