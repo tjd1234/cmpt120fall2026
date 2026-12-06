@@ -163,7 +163,12 @@ presentation.
 
 ### Week 14 (Dec 7)
 
-- final class
+- final class!
+
+- [Lecture examples](https://github.com/tjd1234/cmpt120fall2026/tree/main/lectures):
+  - [lecture 31 examples](lectures/lecture31/)
+  - [some extra file practice examples ](lectures/file_practice)
+
 
 ## Sample Exams
 
