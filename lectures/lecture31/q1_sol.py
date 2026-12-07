@@ -6,7 +6,7 @@ a) What does this program print?
 ```python 
 result = 0 
 for i in range(10):
-    for i in range(5):
+    for j in range(5):
         result += 1
 
 print(result)
@@ -17,7 +17,7 @@ b) What does this program print?
 ```python
 result = 0 
 for i in range(2, 6):
-    for i in range(4, 8):
+    for j in range(4, 8):
         result += 1
         
 print(result)
@@ -27,8 +27,9 @@ c) What does this program print?
 
 ```python 
 def loops_c(a, b, c, d):
-    result = 0 for i in range(a, b):
-        for i in range(c, d):
+    result = 0 
+    for i in range(a, b):
+        for j in range(c, d):
             result += 1
     return result 
 
@@ -45,7 +46,7 @@ d) In general, what does loops_c(a, b, c, d) return? Write your answer in terms
 def loops_a():
     result = 0
     for i in range(10):
-        for i in range(5):
+        for j in range(5):
             result += 1
     print(f'loops_a result = {result}')
 
@@ -54,7 +55,7 @@ def loops_a():
 def loops_b():
     result = 0
     for i in range(2, 6):
-        for i in range(4, 8):
+        for j in range(4, 8):
             result += 1
     print(f'loops_b result = {result}')
 
@@ -63,7 +64,7 @@ def loops_b():
 def loops_c(a, b, c, d):
     result = 0
     for i in range(a, b):
-        for i in range(c, d):
+        for j in range(c, d):
             result += 1
     return result 
 
