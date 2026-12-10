@@ -188,8 +188,8 @@ presentation.
 - [String function practice](exams/string_functions/string_fns.ipynb) ([solutions](exams/string_functions/string_fns_sol.ipynb))
 - [Spring 2026 midterm](exams/120spring2026midterm.pdf) ([solutions](exams/120spring2026midterm_sol.pdf))
 - [List practice](exams/practice/list_practice_start.py) ([solutions](exams/practice/list_practice_sol.py)); [List functions](exams/practice/list_functions_start.py) ([solutions](exams/practice/list_functions_sol.py))
-- [Email address question](emailAddress.pdf) ([sample
-  solution](emailAddress_sol.pdf))
+- [Email address question](exams/emailAddress.pdf) ([sample
+  solution](exams/emailAddress_sol.pdf))
 
 Here is an [exam timer](https://tjd1234.github.io/examclock/examclock.html) that
 shows the remaining time in an exam.
